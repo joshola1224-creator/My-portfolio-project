@@ -1,0 +1,313 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+#nav-bar {
+    background-color: black;
+    padding: 10px;
+    top: 0;
+    height: 60px;
+    display: flex;
+    justify-content: space-around;
+    position: sticky;
+    z-index: 1;
+}
+
+ul {
+    display: flex;
+    padding-top: 15px;
+}
+
+
+li .resume{
+    color: black;
+    border-radius: 20px;
+    background-color: orange;
+    font-size: 16px;
+    border: none;
+    padding: 12px 23px;
+    margin-left: 20px;
+}
+
+
+a {
+    text-decoration: none;
+    padding: 0 10px;
+    color: white;
+}
+
+li {
+    list-style: none;
+}
+
+#logo {
+    width: 50px;
+    height: 50px;
+}
+
+
+#myself img {
+    width: 170px;
+    height: 170px;
+    border-radius: 50%;
+    margin-left: 580px;
+    margin-top: 50px;
+    margin-bottom: 7px;
+    animation-duration: 10s;
+    animation-iteration-count: infinite;
+    
+}
+
+#myself h1 {
+    color: white;
+    margin-left: 580px;
+    padding-bottom: 20px;
+}
+
+#myself h2 {
+   font-size: 50px; 
+   color: white;
+   text-align: center;
+   margin: auto;
+   width: 900px;
+}
+
+#myself span {
+    color: white;
+    margin-left: 300px;
+    font-size: 20px;
+}
+
+ul i {
+    color: black;
+    padding-left: 2px;
+}
+
+
+.btn {
+    color: gray;
+    background-color: white;
+    width: 190px;
+    height: 5cap;
+    border-radius: 50px;
+    border: none;
+    margin: auto;
+    margin-left: 555px;
+    margin-top: 20px;
+}
+
+.division {
+    width: 90%;
+    height: 2px;
+    background-color: grey;
+     margin-top: 70px;
+     margin-bottom: 70px;
+     margin-left: 55px;
+}
+
+.sec2 h1 {
+    color: white;
+    margin-left: 590px;
+    font-size: 45px;
+}
+
+.sec2 p {
+    color: white;
+    margin-left: 470px;
+    font-size: 25px;
+    margin-bottom: 10px;
+}
+
+
+#pro {
+   display: flex;
+   margin-left: 120px;
+}
+  
+
+
+.ppro1 {
+    background-color: white;
+    width: 30%;
+    height: 320px;
+    border-radius: 25px;
+    border: none;
+}
+
+
+.ppro1:hover {
+    opacity: 0.8;
+    
+}
+
+.ppro2 {
+    background-color: white;
+    width: 30%;
+    height: 320px;
+    border-radius: 25px;
+    border: none;
+}
+
+.ppro2:hover {
+    opacity: 0.8;
+    
+}
+
+.ppro3 {
+    background-color: white;
+    width: 30%;
+    height: 320px;
+    border-radius: 25px;
+    border: none;
+}
+
+.ppro3:hover {
+    opacity: 0.8;
+    
+}
+
+.ppro4 {
+    background-color: white;
+    width: 30%;
+    height: 320px;
+    border-radius: 25px;
+    border: none;
+}
+
+.ppro4:hover {
+    opacity: 0.8;
+    
+}
+
+.ppro5 {
+    background-color: white;
+    width: 30%;
+    height: 320px;
+    border-radius: 25px;
+    border: none;
+}
+
+.ppro5:hover {
+    opacity: 0.8;
+    
+}
+
+.ppro6 {
+    background-color: white;
+    width: 30%;
+    height: 320px;
+    border-radius: 25px;
+    border: none;
+}
+
+.ppro6:hover {
+    opacity: 0.8;
+    
+}
+
+.secbtn {
+    color: gray;
+    background-color: white;
+    width: 190px;
+    height: 5cap;
+    border-radius: 50px;
+    border: none;
+    margin: auto;
+    margin-left: 555px;
+    margin-top: 20px;
+}
+
+.btn2  {
+    color: black;
+    background-color: white;
+    width: 190px;
+    height: 5cap;
+    border-radius: 50px;
+    border: none;
+    margin: auto;
+    margin-left: 555px;
+    margin-top: 20px;
+}
+
+.btn2 i {
+    color: black;
+    padding-left: 2px;
+} 
+.footer{
+    background-color: rgb(46, 46, 46);
+    color: white;
+    text-align: center;
+    margin-top: 30px;
+    padding-bottom: 50px;
+}
+
+.footer h3 {
+    font-size: 14px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+
+.footer i {
+    font-size: 20px;
+    margin-left: 10px;
+}
+.project-info {
+     display: flex;
+     justify-content: space-between;
+     opacity: 0.5;
+     position: absolute;
+     
+    }
+.project-bio {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    position: relative;
+    top: 160px;
+    left: 10px;
+}
+#entralfootnav {
+    padding-bottom: 15px;
+}
+
+.footnav1 {
+    width: 70px;
+    background-color: black;
+    font-size: 8px;
+    height: 15px;
+    color: white;
+    margin-left: 45%;
+    margin-top: 15px;
+    padding-top: 3px;
+}
+
+.footnav2 {
+    width: 70px;
+    background-color: yellow;
+    font-size: 8px;
+    height: 15px;
+    color: rgba(0, 0, 0, 0.932);
+    float: right;
+    margin-right: 45%;
+    margin-bottom: 60px;
+    padding-top: 3px;
+    
+}
+
+.footer p {
+    color: white;
+    padding-top: 20px;
+    
+    margin-left: 500px
+    
+}
+
+
+
+
+
+
+
